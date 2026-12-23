@@ -3,7 +3,7 @@
 
 package:
   name: r-lmomco
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 13b708f44f6eeeca7dd91a32f87b6f1322c6fcb00c2bef9966c22276137a2588
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
